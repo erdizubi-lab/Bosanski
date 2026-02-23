@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<title>Notafilija i Novac u BiH</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/64/Bosnia_and_Herzegovina_Convertible_Mark_banknotes.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+.container {
+    background: rgba(0,0,0,0.85);
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+details {
+    background: rgba(255,255,255,0.1);
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+summary {
+    font-size: 24px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Notafilija i Papirni Novac u Bosni i Hercegovini</h1>
+
+<details>
+<summary>Šta je novac?</summary>
+<p>
+Novac je univerzalno sredstvo razmjene koje omogućava ljudima da kupuju i prodaju robu i usluge bez potrebe za direktnom razmjenom dobara. On predstavlja standardnu mjeru vrijednosti, olakšava trgovinske transakcije i omogućava upoređivanje cijena različitih proizvoda i usluga. Novac također omogućava štednju, jer se vrijednost može sačuvati i prenijeti kroz vrijeme. Bez novca, savremena ekonomija bi bila izuzetno neefikasna i složena.
+</p>
+</details>
+
+<details>
+<summary>Šta je papirni novac?</summary>
+<p>
+Papirni novac je oblik novca koji izdaje država preko centralne banke i koristi se kao zakonsko sredstvo plaćanja. Za razliku od metalnog novca, lakši je za transport i olakšava veće transakcije. Prvi papirni novac pojavio se u Kini, gdje su trgovci koristili potvrde o depozitima umjesto metalnih kovanica. Danas papirni novac sadrži zaštitne elemente poput vodenih žigova i mikroštampe, te olakšava svakodnevne finansijske aktivnosti.
+</p>
+</details>
+
+<details>
+<summary>Kovani ili papirni novac – šta je starije?</summary>
+<p>
+Kovani novac je historijski stariji oblik novca i prvi put se pojavio prije više hiljada godina, izrađivan od plemenitih metala i služio kao standardizovano sredstvo razmjene. Prve kovanice nastale su u drevnoj Lidiji i ubrzo su korišćene u trgovini širom regije. Papirni novac pojavio se mnogo kasnije i služio je kao praktičnije rješenje za prenos veće vrijednosti. Danas oba oblika postoje paralelno, ali papirni novac dominira u svakodnevnoj upotrebi.
+</p>
+</details>
+
+<details>
+<summary>Numizmatika i notafilija</summary>
+<p>
+Numizmatika proučava kovanice, medalje i druge metalne novčane oblike, dok se notafilija fokusira na proučavanje papirnog novca i novčanica. Ove discipline omogućavaju bolje razumijevanje ekonomskih, kulturnih i političkih promjena kroz historiju. Kolekcionari proučavaju dizajn, materijal, simboliku i historijski kontekst novca. Numizmatika i notafilija su popularni hobiji i edukativne aktivnosti širom svijeta.
+</p>
+</details>
+
+<details>
+<summary>Novac u Bosni i Hercegovini</summary>
+<p>
+U BiH koristi se konvertibilna marka (KM), uvedena krajem 1990-ih godina radi stabilizacije nacionalnog monetarnog sistema. KM je podijeljena na feninge i postoji u obliku kovanica i papirnih novčanica. Novčanice prikazuju poznate kulturne i historijske ličnosti i motive koji predstavljaju identitet države. KM je vezana za euro, što dodatno doprinosi stabilnosti. Građani svakodnevno koriste KM u trgovini, bankama i za plaćanje javnih usluga.
+</p>
+</details>
+
+<details>
+<summary>Centralna banka BiH</summary>
+<p>
+Centralna banka BiH osnovana je 1997. godine radi očuvanja stabilnosti monetarnog sistema, izdavanja novca i upravljanja deviznim rezervama. Njena odgovornost uključuje nadzor nad radom komercijalnih banaka, očuvanje stabilnosti cijena i osiguravanje povjerenja građana u finansijski sistem.
+</p>
+</details>
+
+<details>
+<summary>Kolekcionarstvo u BiH</summary>
+<p>
+Kolekcionarstvo novčanica i kovanica u BiH postoji među entuzijastima svih generacija. Sakupljaju stare dinare i novčanice u posebnim albumima koji ih štite od oštećenja i prljavštine. Vrijednost rijetkih i dobro očuvanih primjeraka često raste s vremenom. Kolekcionarstvo je i hobi i investicija te omogućava bolje razumijevanje historije, ekonomije i kulture zemlje.
+</p>
+</details>
+
+<details>
+<summary>Pisci na novčanicama</summary>
+<p>
+Na papirnim novčanicama prikazani su poznati pisci i kulturne ličnosti, kako bi se istaklo kulturno naslijeđe države. Izbor se temelji na doprinosu književnosti i obrazovanju. Novčanice tako postaju više od sredstva plaćanja – simbolizuju identitet, obrazovanje i kulturno pamćenje.
+</p>
+</details>
+
+</div>
+</body>
+</html>
